@@ -1,0 +1,57 @@
+{
+
+    "appId": "com.nettica.agent",
+    "productName": "Nettica Agent",
+    "icon": "build/icon.icns",
+
+    "publish": [
+      {
+        "provider": "generic",
+        "url": "https://nettica.com/downloads"
+      }
+    ],
+    
+  "mac": {
+    "icon": "build/icon.icns",
+    "category": "public.app-category.utilities"
+  },
+
+  "pkg": {
+    "isRelocatable": false,
+    "overwriteAction": "upgrade"
+  },
+
+  "linux" : {
+    "icon": "build/icon.icns",
+    "category": "Network",
+    "target": [
+      "deb",
+      "rpm"
+    ],
+    "executableArgs": [
+      "--no-sandbox"
+    ]
+  },
+
+  "win": {
+    "icon": "build/icon.ico",
+    "appId": "com.nettica.agent",
+    "sign": "sign.js",
+    "certificateSubjectName": "Nettica Corporation",
+    "rfc3161TimeStampServer": "http://ts.ssl.com",
+    "timeStampServer": "http://ts.ssl.com"
+
+  },
+  "nsis": {
+    "oneClick": true,
+    "perMachine": true,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": false,
+    "include": "build/installer.nsh",
+    "runAfterFinish": true,
+    "createDesktopShortcut": true, 
+    "createStartMenuShortcut": true,
+    "artifactName" : "nettica.agent-${version}.${ext}"
+  }
+}
+
