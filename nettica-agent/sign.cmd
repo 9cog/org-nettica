@@ -1,0 +1,1 @@
+signtool.exe sign /fd sha256 /tr http://ts.ssl.com /td sha256 /n "Nettica Corporation" "dist_electron\nettica.agent*.exe"
